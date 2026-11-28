@@ -1,5 +1,5 @@
 window.__FIXED8_PATTERN_REPORT__ = {
-  "generatedAt": "2026-11-27T22:40:59.851Z",
+  "generatedAt": "2026-11-28T14:29:55.341Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -26129,7 +26129,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
       "currentWindow": {
         "start": 331,
         "end": 335,
-        "count": 1,
+        "count": 2,
         "expected": 5,
         "basisStart": 231,
         "basisEnd": 330,
@@ -26207,7 +26207,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 4,
+        "remainingDraws": 3,
         "nextAction": "watch-current-window",
         "switchSignal": "active-window-not-covered-yet"
       }
@@ -26218,29 +26218,30 @@ window.__FIXED8_PATTERN_REPORT__ = {
       "mode": "rolling-contiguous",
       "poolSize": 8,
       "pool": [
-        "03",
         "07",
         "16",
         "17",
+        "19",
         "23",
         "24",
-        "46",
-        "49"
+        "26",
+        "46"
       ],
-      "totalWindows": 327,
+      "totalWindows": 328,
       "coveredWindows": 271,
-      "missCount": 56,
-      "hitRate": 82.87,
+      "missCount": 57,
+      "hitRate": 82.62,
       "fullCovered": false,
       "missWindows": [
         {
-          "start": 6,
-          "end": 10,
+          "start": 11,
+          "end": 15,
           "nums": [
-            "04",
-            "19",
-            "21",
-            "37"
+            "27",
+            "28",
+            "32",
+            "41",
+            "49"
           ]
         },
         {
@@ -26310,16 +26311,6 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 41,
-          "end": 45,
-          "nums": [
-            "01",
-            "19",
-            "25",
-            "28"
-          ]
-        },
-        {
           "start": 51,
           "end": 55,
           "nums": [
@@ -26359,6 +26350,28 @@ window.__FIXED8_PATTERN_REPORT__ = {
             "29",
             "33",
             "34"
+          ]
+        },
+        {
+          "start": 88,
+          "end": 92,
+          "nums": [
+            "06",
+            "27",
+            "36",
+            "37",
+            "49"
+          ]
+        },
+        {
+          "start": 89,
+          "end": 93,
+          "nums": [
+            "06",
+            "36",
+            "37",
+            "40",
+            "49"
           ]
         },
         {
@@ -26406,6 +26419,28 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
+          "start": 103,
+          "end": 107,
+          "nums": [
+            "01",
+            "06",
+            "22",
+            "28",
+            "49"
+          ]
+        },
+        {
+          "start": 104,
+          "end": 108,
+          "nums": [
+            "01",
+            "22",
+            "28",
+            "45",
+            "49"
+          ]
+        },
+        {
           "start": 110,
           "end": 114,
           "nums": [
@@ -26446,6 +26481,39 @@ window.__FIXED8_PATTERN_REPORT__ = {
             "08",
             "11",
             "44"
+          ]
+        },
+        {
+          "start": 124,
+          "end": 128,
+          "nums": [
+            "31",
+            "37",
+            "39",
+            "45",
+            "49"
+          ]
+        },
+        {
+          "start": 125,
+          "end": 129,
+          "nums": [
+            "31",
+            "37",
+            "41",
+            "45",
+            "49"
+          ]
+        },
+        {
+          "start": 126,
+          "end": 130,
+          "nums": [
+            "29",
+            "37",
+            "41",
+            "45",
+            "49"
           ]
         },
         {
@@ -26558,55 +26626,25 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 171,
-          "end": 175,
+          "start": 161,
+          "end": 165,
           "nums": [
-            "26",
-            "28",
-            "41",
-            "44"
+            "03",
+            "08",
+            "21",
+            "32",
+            "37"
           ]
         },
         {
-          "start": 172,
-          "end": 176,
+          "start": 162,
+          "end": 166,
           "nums": [
-            "10",
-            "26",
-            "41",
-            "44"
-          ]
-        },
-        {
-          "start": 173,
-          "end": 177,
-          "nums": [
-            "10",
-            "14",
-            "26",
-            "41"
-          ]
-        },
-        {
-          "start": 174,
-          "end": 178,
-          "nums": [
-            "10",
-            "14",
-            "18",
-            "26",
-            "41"
-          ]
-        },
-        {
-          "start": 175,
-          "end": 179,
-          "nums": [
-            "10",
-            "14",
-            "15",
-            "18",
-            "26"
+            "03",
+            "06",
+            "21",
+            "32",
+            "37"
           ]
         },
         {
@@ -26618,59 +26656,6 @@ window.__FIXED8_PATTERN_REPORT__ = {
             "15",
             "18",
             "21"
-          ]
-        },
-        {
-          "start": 177,
-          "end": 181,
-          "nums": [
-            "14",
-            "15",
-            "18",
-            "19",
-            "21"
-          ]
-        },
-        {
-          "start": 178,
-          "end": 182,
-          "nums": [
-            "15",
-            "18",
-            "19",
-            "21",
-            "41"
-          ]
-        },
-        {
-          "start": 191,
-          "end": 195,
-          "nums": [
-            "09",
-            "25",
-            "26",
-            "29"
-          ]
-        },
-        {
-          "start": 192,
-          "end": 196,
-          "nums": [
-            "09",
-            "25",
-            "26",
-            "39"
-          ]
-        },
-        {
-          "start": 193,
-          "end": 197,
-          "nums": [
-            "08",
-            "09",
-            "25",
-            "26",
-            "39"
           ]
         },
         {
@@ -26696,6 +26681,61 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
+          "start": 201,
+          "end": 205,
+          "nums": [
+            "03",
+            "05",
+            "25",
+            "32",
+            "40"
+          ]
+        },
+        {
+          "start": 202,
+          "end": 206,
+          "nums": [
+            "03",
+            "05",
+            "25",
+            "40",
+            "47"
+          ]
+        },
+        {
+          "start": 203,
+          "end": 207,
+          "nums": [
+            "03",
+            "05",
+            "25",
+            "31",
+            "47"
+          ]
+        },
+        {
+          "start": 209,
+          "end": 213,
+          "nums": [
+            "01",
+            "06",
+            "08",
+            "35",
+            "49"
+          ]
+        },
+        {
+          "start": 210,
+          "end": 214,
+          "nums": [
+            "01",
+            "04",
+            "06",
+            "35",
+            "49"
+          ]
+        },
+        {
           "start": 211,
           "end": 215,
           "nums": [
@@ -26718,67 +26758,56 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 213,
-          "end": 217,
+          "start": 239,
+          "end": 243,
           "nums": [
-            "04",
-            "14",
-            "26",
-            "35",
-            "37"
+            "05",
+            "09",
+            "21",
+            "27",
+            "49"
           ]
         },
         {
-          "start": 266,
-          "end": 270,
+          "start": 262,
+          "end": 266,
           "nums": [
             "08",
-            "19",
-            "22",
-            "40"
+            "09",
+            "21",
+            "30",
+            "49"
           ]
         },
         {
-          "start": 267,
-          "end": 271,
+          "start": 263,
+          "end": 267,
           "nums": [
-            "19",
-            "22",
-            "35",
-            "40"
+            "08",
+            "09",
+            "21",
+            "40",
+            "49"
           ]
         },
         {
-          "start": 268,
-          "end": 272,
+          "start": 264,
+          "end": 268,
           "nums": [
-            "02",
-            "19",
-            "22",
-            "35",
-            "40"
+            "08",
+            "21",
+            "40",
+            "49"
           ]
         },
         {
-          "start": 269,
-          "end": 273,
+          "start": 265,
+          "end": 269,
           "nums": [
-            "02",
-            "05",
-            "19",
+            "08",
             "22",
-            "35"
-          ]
-        },
-        {
-          "start": 270,
-          "end": 274,
-          "nums": [
-            "02",
-            "05",
-            "19",
-            "33",
-            "35"
+            "40",
+            "49"
           ]
         },
         {
@@ -26814,25 +26843,14 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 317,
-          "end": 321,
+          "start": 312,
+          "end": 316,
           "nums": [
-            "05",
-            "20",
-            "26",
+            "03",
+            "31",
             "38",
-            "41"
-          ]
-        },
-        {
-          "start": 327,
-          "end": 331,
-          "nums": [
-            "06",
-            "13",
-            "26",
-            "44",
-            "45"
+            "43",
+            "48"
           ]
         }
       ],
@@ -33875,8 +33893,8 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "40",
         "46"
       ],
-      "totalWindows": 24,
-      "coveredWindows": 24,
+      "totalWindows": 25,
+      "coveredWindows": 25,
       "missCount": 0,
       "hitRate": 100,
       "fullCovered": true,
@@ -33887,8 +33905,8 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "phases": [
           {
             "start": 1,
-            "end": 120,
-            "windowCount": 24,
+            "end": 125,
+            "windowCount": 25,
             "pool": [
               "02",
               "03",
@@ -33899,7 +33917,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
               "27",
               "34"
             ],
-            "coveredWindows": 24
+            "coveredWindows": 25
           }
         ]
       },
@@ -33929,11 +33947,15 @@ window.__FIXED8_PATTERN_REPORT__ = {
           {
             "start": 116,
             "end": 230,
-            "windowCount": 1,
+            "windowCount": 2,
             "pool": [
-              "08"
+              "08",
+              "19",
+              "40",
+              "46",
+              "48"
             ],
-            "coveredWindows": 1,
+            "coveredWindows": 2,
             "missCount": 0,
             "fullCovered": true,
             "missWindows": []
@@ -33951,10 +33973,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         ]
       },
       "walkForwardPlan": {
-        "totalWindows": 22,
+        "totalWindows": 23,
         "coveredWindows": 9,
-        "missCount": 13,
-        "hitRate": 40.91,
+        "missCount": 14,
+        "hitRate": 39.13,
         "evaluations": [
           {
             "phaseStart": 1,
@@ -34370,14 +34392,28 @@ window.__FIXED8_PATTERN_REPORT__ = {
               "20"
             ],
             "covered": true
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 121,
+            "end": 125,
+            "basisStart": 116,
+            "basisEnd": 120,
+            "basisWindowCount": 1,
+            "pool": [
+              "08"
+            ],
+            "hits": [],
+            "covered": false
           }
         ]
       },
       "crossYearWalkForwardPlan": {
-        "totalWindows": 22,
+        "totalWindows": 23,
         "coveredWindows": 14,
-        "missCount": 8,
-        "hitRate": 63.64,
+        "missCount": 9,
+        "hitRate": 60.87,
         "evaluations": [
           {
             "phaseStart": 1,
@@ -34939,13 +34975,37 @@ window.__FIXED8_PATTERN_REPORT__ = {
               "20"
             ],
             "covered": true
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 121,
+            "end": 125,
+            "pool": [
+              "01",
+              "02",
+              "04",
+              "05",
+              "08",
+              "20",
+              "23",
+              "24"
+            ],
+            "basis": {
+              "historyYearCount": 4,
+              "currentWindowCount": 1,
+              "currentBasisStart": 116,
+              "currentBasisEnd": 120
+            },
+            "hits": [],
+            "covered": false
           }
         ]
       },
       "currentWindow": {
-        "start": 121,
-        "end": 125,
-        "count": 4,
+        "start": 126,
+        "end": 130,
+        "count": 0,
         "expected": 5,
         "basisStart": null,
         "basisEnd": null,
@@ -34967,19 +35027,19 @@ window.__FIXED8_PATTERN_REPORT__ = {
           },
           "pool": [
             "01",
-            "06",
-            "07",
             "08",
-            "15",
+            "19",
             "24",
             "28",
-            "35"
+            "40",
+            "46",
+            "48"
           ],
           "basis": {
             "historyYearCount": 4,
-            "currentWindowCount": 1,
+            "currentWindowCount": 2,
             "currentBasisStart": 116,
-            "currentBasisEnd": 120
+            "currentBasisEnd": 125
           }
         },
         "recommendedPool": [
@@ -35005,12 +35065,12 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ],
           "crossYearOnly": [
             "01",
-            "06",
-            "07",
-            "15",
+            "19",
             "24",
             "28",
-            "35"
+            "40",
+            "46",
+            "48"
           ],
           "intersection": [
             "08"
@@ -35026,9 +35086,9 @@ window.__FIXED8_PATTERN_REPORT__ = {
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 1,
+        "remainingDraws": 5,
         "nextAction": "watch-current-window",
-        "switchSignal": "active-window-not-covered-yet"
+        "switchSignal": "no-current-draws"
       }
     },
     {
@@ -35046,10 +35106,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "46",
         "49"
       ],
-      "totalWindows": 120,
-      "coveredWindows": 118,
+      "totalWindows": 121,
+      "coveredWindows": 119,
       "missCount": 2,
-      "hitRate": 98.33,
+      "hitRate": 98.35,
       "fullCovered": false,
       "missWindows": [
         {
