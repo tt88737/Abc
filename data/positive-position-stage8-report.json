@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T12:01:40.174Z",
+  "generatedAt": "2026-12-02T12:26:01.870Z",
   "sources": [
     {
-      "generatedAt": "2026-12-02T12:01:40.566Z",
+      "generatedAt": "2026-12-02T12:26:02.234Z",
       "source": "am",
       "sourceName": "澳门",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -2523,7 +2523,7 @@
       ]
     },
     {
-      "generatedAt": "2026-12-02T12:01:40.572Z",
+      "generatedAt": "2026-12-02T12:26:02.241Z",
       "source": "hk",
       "sourceName": "香港",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
