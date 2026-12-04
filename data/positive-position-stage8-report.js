@@ -1,8 +1,8 @@
 window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
-  "generatedAt": "2026-12-04T21:43:59.504Z",
+  "generatedAt": "2026-12-04T22:00:05.229Z",
   "sources": [
     {
-      "generatedAt": "2026-12-04T21:44:00.091Z",
+      "generatedAt": "2026-12-04T22:00:05.736Z",
       "source": "am",
       "sourceName": "澳门",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -2523,7 +2523,7 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
       ]
     },
     {
-      "generatedAt": "2026-12-04T21:44:00.100Z",
+      "generatedAt": "2026-12-04T22:00:05.744Z",
       "source": "hk",
       "sourceName": "香港",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
