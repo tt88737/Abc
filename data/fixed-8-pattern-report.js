@@ -1,5 +1,5 @@
 window.__FIXED8_PATTERN_REPORT__ = {
-  "generatedAt": "2026-12-05T14:29:52.910Z",
+  "generatedAt": "2026-12-05T21:34:05.099Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
