@@ -1,5 +1,5 @@
 window.__FIXED8_PATTERN_REPORT__ = {
-  "generatedAt": "2026-12-05T21:54:21.861Z",
+  "generatedAt": "2026-12-06T14:28:54.405Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -23074,61 +23074,96 @@ window.__FIXED8_PATTERN_REPORT__ = {
       "mode": "fixed-block",
       "poolSize": 8,
       "pool": [
-        "01",
-        "08",
-        "10",
-        "17",
+        "05",
+        "07",
+        "14",
+        "16",
+        "19",
         "24",
         "26",
-        "30",
-        "41"
+        "46"
       ],
-      "totalWindows": 67,
+      "totalWindows": 68,
       "coveredWindows": 57,
-      "missCount": 10,
-      "hitRate": 85.07,
+      "missCount": 11,
+      "hitRate": 83.82,
       "fullCovered": false,
       "missWindows": [
         {
-          "start": 6,
-          "end": 10,
+          "start": 11,
+          "end": 15,
           "nums": [
-            "04",
-            "19",
-            "21",
-            "37"
+            "27",
+            "28",
+            "32",
+            "41",
+            "49"
           ]
         },
         {
-          "start": 16,
-          "end": 20,
+          "start": 56,
+          "end": 60,
           "nums": [
-            "16",
-            "38",
-            "40",
-            "47"
-          ]
-        },
-        {
-          "start": 76,
-          "end": 80,
-          "nums": [
-            "02",
-            "03",
-            "29",
-            "35",
-            "46"
-          ]
-        },
-        {
-          "start": 141,
-          "end": 145,
-          "nums": [
-            "05",
+            "09",
+            "10",
             "23",
+            "31",
+            "48"
+          ]
+        },
+        {
+          "start": 91,
+          "end": 95,
+          "nums": [
+            "06",
+            "17",
+            "35",
+            "37",
+            "40"
+          ]
+        },
+        {
+          "start": 96,
+          "end": 100,
+          "nums": [
+            "11",
+            "12",
+            "17",
             "33",
-            "43",
-            "44"
+            "43"
+          ]
+        },
+        {
+          "start": 101,
+          "end": 105,
+          "nums": [
+            "01",
+            "06",
+            "20",
+            "28",
+            "39"
+          ]
+        },
+        {
+          "start": 111,
+          "end": 115,
+          "nums": [
+            "01",
+            "02",
+            "04",
+            "09",
+            "30"
+          ]
+        },
+        {
+          "start": 126,
+          "end": 130,
+          "nums": [
+            "29",
+            "37",
+            "41",
+            "45",
+            "49"
           ]
         },
         {
@@ -23143,46 +23178,24 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 201,
-          "end": 205,
+          "start": 161,
+          "end": 165,
           "nums": [
             "03",
-            "05",
-            "25",
-            "32",
-            "40"
-          ]
-        },
-        {
-          "start": 231,
-          "end": 235,
-          "nums": [
-            "07",
-            "20",
-            "32",
-            "39",
-            "42"
-          ]
-        },
-        {
-          "start": 241,
-          "end": 245,
-          "nums": [
-            "09",
-            "18",
+            "08",
             "21",
-            "46",
-            "49"
+            "32",
+            "37"
           ]
         },
         {
-          "start": 306,
-          "end": 310,
+          "start": 296,
+          "end": 300,
           "nums": [
+            "08",
             "13",
-            "15",
-            "42",
-            "46"
+            "23",
+            "38"
           ]
         },
         {
@@ -23235,14 +23248,15 @@ window.__FIXED8_PATTERN_REPORT__ = {
           },
           {
             "start": 296,
-            "end": 335,
-            "windowCount": 8,
+            "end": 340,
+            "windowCount": 9,
             "pool": [
+              "02",
               "13",
               "26",
               "43"
             ],
-            "coveredWindows": 8
+            "coveredWindows": 9
           }
         ]
       },
@@ -23291,18 +23305,18 @@ window.__FIXED8_PATTERN_REPORT__ = {
           {
             "start": 231,
             "end": 365,
-            "windowCount": 21,
+            "windowCount": 22,
             "pool": [
+              "02",
               "05",
-              "15",
-              "20",
               "21",
               "22",
               "23",
               "38",
+              "42",
               "43"
             ],
-            "coveredWindows": 21,
+            "coveredWindows": 22,
             "missCount": 0,
             "fullCovered": true,
             "missWindows": []
@@ -23310,10 +23324,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         ]
       },
       "walkForwardPlan": {
-        "totalWindows": 64,
+        "totalWindows": 65,
         "coveredWindows": 27,
-        "missCount": 37,
-        "hitRate": 42.19,
+        "missCount": 38,
+        "hitRate": 41.54,
         "evaluations": [
           {
             "phaseStart": 1,
@@ -24541,14 +24555,34 @@ window.__FIXED8_PATTERN_REPORT__ = {
               "13"
             ],
             "covered": true
+          },
+          {
+            "phaseStart": 231,
+            "phaseEnd": 365,
+            "start": 336,
+            "end": 340,
+            "basisStart": 231,
+            "basisEnd": 335,
+            "basisWindowCount": 21,
+            "pool": [
+              "05",
+              "07",
+              "15",
+              "21",
+              "22",
+              "23",
+              "38"
+            ],
+            "hits": [],
+            "covered": false
           }
         ]
       },
       "crossYearWalkForwardPlan": {
-        "totalWindows": 64,
+        "totalWindows": 65,
         "coveredWindows": 37,
-        "missCount": 27,
-        "hitRate": 57.81,
+        "missCount": 28,
+        "hitRate": 56.92,
         "evaluations": [
           {
             "phaseStart": 1,
@@ -26173,25 +26207,49 @@ window.__FIXED8_PATTERN_REPORT__ = {
               "24"
             ],
             "covered": true
+          },
+          {
+            "phaseStart": 231,
+            "phaseEnd": 365,
+            "start": 336,
+            "end": 340,
+            "pool": [
+              "04",
+              "05",
+              "07",
+              "10",
+              "15",
+              "24",
+              "44",
+              "46"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 21,
+              "currentBasisStart": 231,
+              "currentBasisEnd": 335
+            },
+            "hits": [],
+            "covered": false
           }
         ]
       },
       "currentWindow": {
-        "start": 336,
-        "end": 340,
-        "count": 4,
+        "start": 341,
+        "end": 345,
+        "count": 0,
         "expected": 5,
         "basisStart": 231,
-        "basisEnd": 335,
-        "basisWindowCount": 21,
+        "basisEnd": 340,
+        "basisWindowCount": 22,
         "pool": [
+          "02",
           "05",
-          "15",
-          "20",
           "21",
           "22",
           "23",
           "38",
+          "42",
           "43"
         ],
         "crossYearPool": {
@@ -26202,34 +26260,34 @@ window.__FIXED8_PATTERN_REPORT__ = {
           "pool": [
             "04",
             "05",
-            "20",
             "21",
             "24",
             "38",
             "41",
+            "42",
             "46"
           ],
           "basis": {
             "historyYearCount": 6,
-            "currentWindowCount": 21,
+            "currentWindowCount": 22,
             "currentBasisStart": 231,
-            "currentBasisEnd": 335
+            "currentBasisEnd": 340
           }
         },
         "recommendedPool": [
+          "02",
           "05",
-          "15",
-          "20",
           "21",
           "22",
           "23",
           "38",
+          "42",
           "43"
         ],
         "recommendationMode": "same-year-stage",
         "comparePools": {
           "sameYearOnly": [
-            "15",
+            "02",
             "22",
             "23",
             "43"
@@ -26242,9 +26300,9 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ],
           "intersection": [
             "05",
-            "20",
             "21",
-            "38"
+            "38",
+            "42"
           ]
         },
         "tracking": {
@@ -26257,9 +26315,9 @@ window.__FIXED8_PATTERN_REPORT__ = {
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 1,
+        "remainingDraws": 5,
         "nextAction": "watch-current-window",
-        "switchSignal": "active-window-not-covered-yet"
+        "switchSignal": "no-current-draws"
       }
     },
     {
@@ -26268,30 +26326,29 @@ window.__FIXED8_PATTERN_REPORT__ = {
       "mode": "rolling-contiguous",
       "poolSize": 8,
       "pool": [
+        "02",
         "07",
-        "16",
         "17",
-        "19",
         "23",
         "24",
         "26",
-        "46"
+        "46",
+        "49"
       ],
-      "totalWindows": 335,
+      "totalWindows": 336,
       "coveredWindows": 277,
-      "missCount": 58,
-      "hitRate": 82.69,
+      "missCount": 59,
+      "hitRate": 82.44,
       "fullCovered": false,
       "missWindows": [
         {
-          "start": 11,
-          "end": 15,
+          "start": 6,
+          "end": 10,
           "nums": [
-            "27",
-            "28",
-            "32",
-            "41",
-            "49"
+            "04",
+            "19",
+            "21",
+            "37"
           ]
         },
         {
@@ -26328,36 +26385,108 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 23,
-          "end": 27,
+          "start": 15,
+          "end": 19,
           "nums": [
-            "02",
+            "16",
+            "38",
+            "40",
+            "41",
+            "47"
+          ]
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "nums": [
+            "16",
+            "38",
+            "40",
+            "47"
+          ]
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "nums": [
+            "10",
+            "16",
+            "40",
+            "47"
+          ]
+        },
+        {
+          "start": 18,
+          "end": 22,
+          "nums": [
+            "10",
+            "16",
+            "40",
+            "47"
+          ]
+        },
+        {
+          "start": 19,
+          "end": 23,
+          "nums": [
             "09",
-            "34",
-            "35",
-            "38"
+            "10",
+            "16",
+            "47"
           ]
         },
         {
-          "start": 24,
-          "end": 28,
+          "start": 20,
+          "end": 24,
           "nums": [
-            "02",
-            "30",
-            "34",
+            "09",
+            "10",
+            "16",
             "35",
-            "38"
+            "47"
           ]
         },
         {
-          "start": 25,
-          "end": 29,
+          "start": 21,
+          "end": 25,
           "nums": [
-            "02",
-            "29",
-            "30",
+            "09",
+            "10",
+            "16",
             "34",
-            "38"
+            "35"
+          ]
+        },
+        {
+          "start": 41,
+          "end": 45,
+          "nums": [
+            "01",
+            "19",
+            "25",
+            "28"
+          ]
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "nums": [
+            "01",
+            "03",
+            "19",
+            "25",
+            "28"
+          ]
+        },
+        {
+          "start": 43,
+          "end": 47,
+          "nums": [
+            "01",
+            "03",
+            "19",
+            "28",
+            "39"
           ]
         },
         {
@@ -26392,36 +26521,14 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 73,
-          "end": 77,
+          "start": 82,
+          "end": 86,
           "nums": [
-            "02",
-            "10",
-            "29",
-            "33",
-            "34"
-          ]
-        },
-        {
-          "start": 88,
-          "end": 92,
-          "nums": [
-            "06",
-            "27",
-            "36",
-            "37",
-            "49"
-          ]
-        },
-        {
-          "start": 89,
-          "end": 93,
-          "nums": [
-            "06",
-            "36",
-            "37",
-            "40",
-            "49"
+            "05",
+            "12",
+            "16",
+            "19",
+            "27"
           ]
         },
         {
@@ -26469,57 +26576,58 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 103,
-          "end": 107,
+          "start": 108,
+          "end": 112,
           "nums": [
             "01",
+            "09",
+            "16",
+            "30",
+            "45"
+          ]
+        },
+        {
+          "start": 114,
+          "end": 118,
+          "nums": [
+            "04",
+            "08",
+            "16",
+            "22",
+            "30"
+          ]
+        },
+        {
+          "start": 115,
+          "end": 119,
+          "nums": [
+            "04",
+            "08",
+            "11",
+            "16",
+            "22"
+          ]
+        },
+        {
+          "start": 116,
+          "end": 120,
+          "nums": [
             "06",
-            "22",
-            "28",
-            "49"
+            "08",
+            "11",
+            "16",
+            "22"
           ]
         },
         {
-          "start": 104,
-          "end": 108,
+          "start": 117,
+          "end": 121,
           "nums": [
-            "01",
-            "22",
-            "28",
-            "45",
-            "49"
-          ]
-        },
-        {
-          "start": 110,
-          "end": 114,
-          "nums": [
-            "01",
-            "02",
-            "09",
-            "30"
-          ]
-        },
-        {
-          "start": 111,
-          "end": 115,
-          "nums": [
-            "01",
-            "02",
-            "04",
-            "09",
-            "30"
-          ]
-        },
-        {
-          "start": 112,
-          "end": 116,
-          "nums": [
-            "02",
-            "04",
-            "09",
-            "22",
-            "30"
+            "06",
+            "08",
+            "11",
+            "16",
+            "44"
           ]
         },
         {
@@ -26531,39 +26639,6 @@ window.__FIXED8_PATTERN_REPORT__ = {
             "08",
             "11",
             "44"
-          ]
-        },
-        {
-          "start": 124,
-          "end": 128,
-          "nums": [
-            "31",
-            "37",
-            "39",
-            "45",
-            "49"
-          ]
-        },
-        {
-          "start": 125,
-          "end": 129,
-          "nums": [
-            "31",
-            "37",
-            "41",
-            "45",
-            "49"
-          ]
-        },
-        {
-          "start": 126,
-          "end": 130,
-          "nums": [
-            "29",
-            "37",
-            "41",
-            "45",
-            "49"
           ]
         },
         {
@@ -26654,28 +26729,6 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 159,
-          "end": 163,
-          "nums": [
-            "02",
-            "08",
-            "32",
-            "37",
-            "39"
-          ]
-        },
-        {
-          "start": 160,
-          "end": 164,
-          "nums": [
-            "02",
-            "08",
-            "21",
-            "32",
-            "37"
-          ]
-        },
-        {
           "start": 161,
           "end": 165,
           "nums": [
@@ -26698,6 +26751,28 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
+          "start": 163,
+          "end": 167,
+          "nums": [
+            "03",
+            "06",
+            "19",
+            "21",
+            "37"
+          ]
+        },
+        {
+          "start": 164,
+          "end": 168,
+          "nums": [
+            "03",
+            "06",
+            "15",
+            "19",
+            "21"
+          ]
+        },
+        {
           "start": 176,
           "end": 180,
           "nums": [
@@ -26706,6 +26781,59 @@ window.__FIXED8_PATTERN_REPORT__ = {
             "15",
             "18",
             "21"
+          ]
+        },
+        {
+          "start": 177,
+          "end": 181,
+          "nums": [
+            "14",
+            "15",
+            "18",
+            "19",
+            "21"
+          ]
+        },
+        {
+          "start": 178,
+          "end": 182,
+          "nums": [
+            "15",
+            "18",
+            "19",
+            "21",
+            "41"
+          ]
+        },
+        {
+          "start": 187,
+          "end": 191,
+          "nums": [
+            "01",
+            "15",
+            "16",
+            "29"
+          ]
+        },
+        {
+          "start": 188,
+          "end": 192,
+          "nums": [
+            "15",
+            "16",
+            "25",
+            "29"
+          ]
+        },
+        {
+          "start": 189,
+          "end": 193,
+          "nums": [
+            "09",
+            "15",
+            "16",
+            "25",
+            "29"
           ]
         },
         {
@@ -26764,25 +26892,25 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 209,
-          "end": 213,
+          "start": 204,
+          "end": 208,
           "nums": [
-            "01",
-            "06",
-            "08",
-            "35",
-            "49"
+            "03",
+            "05",
+            "19",
+            "31",
+            "47"
           ]
         },
         {
-          "start": 210,
-          "end": 214,
+          "start": 205,
+          "end": 209,
           "nums": [
-            "01",
-            "04",
-            "06",
-            "35",
-            "49"
+            "03",
+            "08",
+            "19",
+            "31",
+            "47"
           ]
         },
         {
@@ -26808,77 +26936,23 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         {
-          "start": 239,
-          "end": 243,
-          "nums": [
-            "05",
-            "09",
-            "21",
-            "27",
-            "49"
-          ]
-        },
-        {
-          "start": 262,
-          "end": 266,
+          "start": 266,
+          "end": 270,
           "nums": [
             "08",
-            "09",
-            "21",
-            "30",
-            "49"
-          ]
-        },
-        {
-          "start": 263,
-          "end": 267,
-          "nums": [
-            "08",
-            "09",
-            "21",
-            "40",
-            "49"
-          ]
-        },
-        {
-          "start": 264,
-          "end": 268,
-          "nums": [
-            "08",
-            "21",
-            "40",
-            "49"
-          ]
-        },
-        {
-          "start": 265,
-          "end": 269,
-          "nums": [
-            "08",
+            "19",
             "22",
-            "40",
-            "49"
+            "40"
           ]
         },
         {
-          "start": 276,
-          "end": 280,
+          "start": 267,
+          "end": 271,
           "nums": [
-            "02",
-            "10",
-            "11",
-            "14",
-            "15"
-          ]
-        },
-        {
-          "start": 277,
-          "end": 281,
-          "nums": [
-            "02",
-            "10",
-            "11",
-            "15"
+            "19",
+            "22",
+            "35",
+            "40"
           ]
         },
         {
@@ -26901,16 +26975,6 @@ window.__FIXED8_PATTERN_REPORT__ = {
             "38",
             "43",
             "48"
-          ]
-        },
-        {
-          "start": 335,
-          "end": 339,
-          "nums": [
-            "02",
-            "14",
-            "22",
-            "42"
           ]
         }
       ],

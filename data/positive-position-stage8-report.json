@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T21:54:21.962Z",
+  "generatedAt": "2026-12-06T14:28:54.490Z",
   "sources": [
     {
-      "generatedAt": "2026-12-05T21:54:22.443Z",
+      "generatedAt": "2026-12-06T14:28:54.866Z",
       "source": "am",
       "sourceName": "澳门",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -2418,8 +2418,8 @@
                     "25",
                     "33"
                   ],
-                  "totalWindows": 21,
-                  "coveredWindows": 21,
+                  "totalWindows": 22,
+                  "coveredWindows": 22,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -2427,17 +2427,17 @@
                 {
                   "position": 2,
                   "pool": [
+                    "03",
                     "04",
-                    "06",
+                    "09",
                     "11",
                     "26",
                     "28",
                     "35",
-                    "40",
-                    "49"
+                    "40"
                   ],
-                  "totalWindows": 21,
-                  "coveredWindows": 21,
+                  "totalWindows": 22,
+                  "coveredWindows": 22,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -2448,14 +2448,14 @@
                     "03",
                     "05",
                     "10",
-                    "14",
                     "15",
+                    "17",
                     "20",
                     "23",
                     "49"
                   ],
-                  "totalWindows": 21,
-                  "coveredWindows": 21,
+                  "totalWindows": 22,
+                  "coveredWindows": 22,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -2468,12 +2468,12 @@
                     "13",
                     "14",
                     "17",
-                    "29",
                     "32",
+                    "38",
                     "47"
                   ],
-                  "totalWindows": 21,
-                  "coveredWindows": 21,
+                  "totalWindows": 22,
+                  "coveredWindows": 22,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -2490,8 +2490,8 @@
                     "20",
                     "24"
                   ],
-                  "totalWindows": 21,
-                  "coveredWindows": 21,
+                  "totalWindows": 22,
+                  "coveredWindows": 22,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -2508,8 +2508,8 @@
                     "40",
                     "45"
                   ],
-                  "totalWindows": 21,
-                  "coveredWindows": 21,
+                  "totalWindows": 22,
+                  "coveredWindows": 22,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -2523,7 +2523,7 @@
       ]
     },
     {
-      "generatedAt": "2026-12-05T21:54:22.451Z",
+      "generatedAt": "2026-12-06T14:28:54.872Z",
       "source": "hk",
       "sourceName": "香港",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
