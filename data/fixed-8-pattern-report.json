@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:51:37.988Z",
+  "generatedAt": "2026-12-07T14:29:28.469Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -26237,7 +26237,7 @@
       "currentWindow": {
         "start": 341,
         "end": 345,
-        "count": 0,
+        "count": 1,
         "expected": 5,
         "basisStart": 231,
         "basisEnd": 340,
@@ -26315,9 +26315,9 @@
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 5,
+        "remainingDraws": 4,
         "nextAction": "watch-current-window",
-        "switchSignal": "no-current-draws"
+        "switchSignal": "active-window-not-covered-yet"
       }
     },
     {
@@ -26335,10 +26335,10 @@
         "46",
         "49"
       ],
-      "totalWindows": 336,
-      "coveredWindows": 277,
+      "totalWindows": 337,
+      "coveredWindows": 278,
       "missCount": 59,
-      "hitRate": 82.44,
+      "hitRate": 82.49,
       "fullCovered": false,
       "missWindows": [
         {
