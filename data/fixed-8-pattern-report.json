@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:04:44.088Z",
+  "generatedAt": "2026-12-12T14:30:31.100Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -26288,7 +26288,7 @@
       "currentWindow": {
         "start": 346,
         "end": 350,
-        "count": 0,
+        "count": 1,
         "expected": 5,
         "basisStart": 231,
         "basisEnd": 345,
@@ -26366,9 +26366,9 @@
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 5,
+        "remainingDraws": 4,
         "nextAction": "watch-current-window",
-        "switchSignal": "no-current-draws"
+        "switchSignal": "active-window-not-covered-yet"
       }
     },
     {
@@ -26386,10 +26386,10 @@
         "46",
         "49"
       ],
-      "totalWindows": 341,
-      "coveredWindows": 279,
+      "totalWindows": 342,
+      "coveredWindows": 280,
       "missCount": 62,
-      "hitRate": 81.82,
+      "hitRate": 81.87,
       "fullCovered": false,
       "missWindows": [
         {
@@ -35254,7 +35254,7 @@
       "currentWindow": {
         "start": 131,
         "end": 135,
-        "count": 0,
+        "count": 1,
         "expected": 5,
         "basisStart": null,
         "basisEnd": null,
@@ -35325,18 +35325,23 @@
           ]
         },
         "tracking": {
-          "status": "watch-current-window",
+          "status": "continue-current-stage",
           "rule": "fixed-8-same-year-stage",
           "noChangeBeforeWindowEnd": true,
           "recalcWhen": "completed-window-miss",
           "stageDecayWhen": "two-completed-window-misses",
           "completedMissStreak": 0
         },
-        "hits": [],
-        "covered": false,
-        "remainingDraws": 5,
-        "nextAction": "watch-current-window",
-        "switchSignal": "no-current-draws"
+        "hits": [
+          {
+            "issue": 131,
+            "num": "11"
+          }
+        ],
+        "covered": true,
+        "remainingDraws": 4,
+        "nextAction": "continue-current-stage",
+        "switchSignal": "current-window-covered"
       }
     },
     {
@@ -35354,10 +35359,10 @@
         "46",
         "49"
       ],
-      "totalWindows": 126,
-      "coveredWindows": 124,
+      "totalWindows": 127,
+      "coveredWindows": 125,
       "missCount": 2,
-      "hitRate": 98.41,
+      "hitRate": 98.43,
       "fullCovered": false,
       "missWindows": [
         {
