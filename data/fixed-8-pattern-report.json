@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:25:00.620Z",
+  "generatedAt": "2026-12-15T14:31:12.279Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -26288,7 +26288,7 @@
       "currentWindow": {
         "start": 346,
         "end": 350,
-        "count": 3,
+        "count": 4,
         "expected": 5,
         "basisStart": 231,
         "basisEnd": 345,
@@ -26375,7 +26375,7 @@
           }
         ],
         "covered": true,
-        "remainingDraws": 2,
+        "remainingDraws": 1,
         "nextAction": "continue-current-stage",
         "switchSignal": "current-window-covered"
       }
@@ -26395,10 +26395,10 @@
         "46",
         "49"
       ],
-      "totalWindows": 344,
-      "coveredWindows": 282,
+      "totalWindows": 345,
+      "coveredWindows": 283,
       "missCount": 62,
-      "hitRate": 81.98,
+      "hitRate": 82.03,
       "fullCovered": false,
       "missWindows": [
         {
@@ -35263,7 +35263,7 @@
       "currentWindow": {
         "start": 131,
         "end": 135,
-        "count": 1,
+        "count": 2,
         "expected": 5,
         "basisStart": null,
         "basisEnd": null,
@@ -35345,10 +35345,14 @@
           {
             "issue": 131,
             "num": "11"
+          },
+          {
+            "issue": 132,
+            "num": "13"
           }
         ],
         "covered": true,
-        "remainingDraws": 4,
+        "remainingDraws": 3,
         "nextAction": "continue-current-stage",
         "switchSignal": "current-window-covered"
       }
@@ -35368,10 +35372,10 @@
         "46",
         "49"
       ],
-      "totalWindows": 127,
-      "coveredWindows": 125,
+      "totalWindows": 128,
+      "coveredWindows": 126,
       "missCount": 2,
-      "hitRate": 98.43,
+      "hitRate": 98.44,
       "fullCovered": false,
       "missWindows": [
         {
