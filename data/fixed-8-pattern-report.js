@@ -1,5 +1,5 @@
 window.__FIXED8_PATTERN_REPORT__ = {
-  "generatedAt": "2026-12-20T18:18:48.634Z",
+  "generatedAt": "2026-12-21T14:31:09.533Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -23083,10 +23083,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "30",
         "42"
       ],
-      "totalWindows": 70,
-      "coveredWindows": 59,
+      "totalWindows": 71,
+      "coveredWindows": 60,
       "missCount": 11,
-      "hitRate": 84.29,
+      "hitRate": 84.51,
       "fullCovered": false,
       "missWindows": [
         {
@@ -23246,15 +23246,16 @@ window.__FIXED8_PATTERN_REPORT__ = {
           },
           {
             "start": 296,
-            "end": 350,
-            "windowCount": 11,
+            "end": 355,
+            "windowCount": 12,
             "pool": [
               "02",
+              "06",
               "13",
               "26",
               "43"
             ],
-            "coveredWindows": 11
+            "coveredWindows": 12
           }
         ]
       },
@@ -23303,7 +23304,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
           {
             "start": 231,
             "end": 365,
-            "windowCount": 24,
+            "windowCount": 25,
             "pool": [
               "02",
               "07",
@@ -23314,7 +23315,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
               "23",
               "38"
             ],
-            "coveredWindows": 24,
+            "coveredWindows": 25,
             "missCount": 0,
             "fullCovered": true,
             "missWindows": []
@@ -23322,10 +23323,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         ]
       },
       "walkForwardPlan": {
-        "totalWindows": 67,
+        "totalWindows": 68,
         "coveredWindows": 29,
-        "missCount": 38,
-        "hitRate": 43.28,
+        "missCount": 39,
+        "hitRate": 42.65,
         "evaluations": [
           {
             "phaseStart": 1,
@@ -24621,14 +24622,35 @@ window.__FIXED8_PATTERN_REPORT__ = {
               "23"
             ],
             "covered": true
+          },
+          {
+            "phaseStart": 231,
+            "phaseEnd": 365,
+            "start": 351,
+            "end": 355,
+            "basisStart": 231,
+            "basisEnd": 350,
+            "basisWindowCount": 24,
+            "pool": [
+              "02",
+              "08",
+              "09",
+              "13",
+              "17",
+              "20",
+              "23",
+              "43"
+            ],
+            "hits": [],
+            "covered": false
           }
         ]
       },
       "crossYearWalkForwardPlan": {
-        "totalWindows": 67,
-        "coveredWindows": 38,
+        "totalWindows": 68,
+        "coveredWindows": 39,
         "missCount": 29,
-        "hitRate": 56.72,
+        "hitRate": 57.35,
         "evaluations": [
           {
             "phaseStart": 1,
@@ -26329,17 +26351,43 @@ window.__FIXED8_PATTERN_REPORT__ = {
             },
             "hits": [],
             "covered": false
+          },
+          {
+            "phaseStart": 231,
+            "phaseEnd": 365,
+            "start": 351,
+            "end": 355,
+            "pool": [
+              "04",
+              "05",
+              "08",
+              "09",
+              "10",
+              "13",
+              "24",
+              "46"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 24,
+              "currentBasisStart": 231,
+              "currentBasisEnd": 350
+            },
+            "hits": [
+              "24"
+            ],
+            "covered": true
           }
         ]
       },
       "currentWindow": {
-        "start": 351,
-        "end": 355,
-        "count": 4,
+        "start": 356,
+        "end": 360,
+        "count": 0,
         "expected": 5,
         "basisStart": 231,
-        "basisEnd": 350,
-        "basisWindowCount": 24,
+        "basisEnd": 355,
+        "basisWindowCount": 25,
         "pool": [
           "02",
           "07",
@@ -26367,9 +26415,9 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ],
           "basis": {
             "historyYearCount": 6,
-            "currentWindowCount": 24,
+            "currentWindowCount": 25,
             "currentBasisStart": 231,
-            "currentBasisEnd": 350
+            "currentBasisEnd": 355
           }
         },
         "recommendedPool": [
@@ -26404,23 +26452,18 @@ window.__FIXED8_PATTERN_REPORT__ = {
           ]
         },
         "tracking": {
-          "status": "continue-current-stage",
+          "status": "watch-current-window",
           "rule": "fixed-8-same-year-stage",
           "noChangeBeforeWindowEnd": true,
           "recalcWhen": "completed-window-miss",
           "stageDecayWhen": "two-completed-window-misses",
           "completedMissStreak": 0
         },
-        "hits": [
-          {
-            "issue": 353,
-            "num": "21"
-          }
-        ],
-        "covered": true,
-        "remainingDraws": 1,
-        "nextAction": "continue-current-stage",
-        "switchSignal": "current-window-covered"
+        "hits": [],
+        "covered": false,
+        "remainingDraws": 5,
+        "nextAction": "watch-current-window",
+        "switchSignal": "no-current-draws"
       }
     },
     {
@@ -26438,10 +26481,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "46",
         "49"
       ],
-      "totalWindows": 350,
-      "coveredWindows": 288,
+      "totalWindows": 351,
+      "coveredWindows": 289,
       "missCount": 62,
-      "hitRate": 82.29,
+      "hitRate": 82.34,
       "fullCovered": false,
       "missWindows": [
         {
