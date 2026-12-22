@@ -1,8 +1,8 @@
 window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
-  "generatedAt": "2026-12-21T22:05:11.180Z",
+  "generatedAt": "2026-12-22T14:28:50.966Z",
   "sources": [
     {
-      "generatedAt": "2026-12-21T22:05:11.772Z",
+      "generatedAt": "2026-12-22T14:28:51.289Z",
       "source": "am",
       "sourceName": "澳门",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -2523,7 +2523,7 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
       ]
     },
     {
-      "generatedAt": "2026-12-21T22:05:11.781Z",
+      "generatedAt": "2026-12-22T14:28:51.294Z",
       "source": "hk",
       "sourceName": "香港",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -4779,17 +4779,17 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
                 {
                   "position": 1,
                   "pool": [
+                    "02",
+                    "04",
                     "06",
                     "08",
                     "11",
                     "15",
                     "24",
-                    "25",
-                    "29",
-                    "30"
+                    "47"
                   ],
-                  "totalWindows": 3,
-                  "coveredWindows": 3,
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -4798,16 +4798,16 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
                   "position": 2,
                   "pool": [
                     "01",
+                    "04",
+                    "09",
                     "11",
                     "14",
                     "18",
                     "20",
-                    "28",
-                    "32",
-                    "34"
+                    "32"
                   ],
-                  "totalWindows": 3,
-                  "coveredWindows": 3,
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -4817,15 +4817,15 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
                   "pool": [
                     "03",
                     "07",
+                    "12",
                     "17",
                     "18",
                     "20",
                     "21",
-                    "22",
                     "28"
                   ],
-                  "totalWindows": 3,
-                  "coveredWindows": 3,
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -4839,11 +4839,11 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
                     "10",
                     "12",
                     "17",
-                    "20",
+                    "37",
                     "42"
                   ],
-                  "totalWindows": 3,
-                  "coveredWindows": 3,
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -4852,16 +4852,16 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
                   "position": 5,
                   "pool": [
                     "02",
+                    "05",
                     "09",
                     "11",
                     "13",
                     "19",
                     "23",
-                    "29",
-                    "35"
+                    "29"
                   ],
-                  "totalWindows": 3,
-                  "coveredWindows": 3,
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
@@ -4876,10 +4876,10 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
                     "17",
                     "18",
                     "23",
-                    "25"
+                    "35"
                   ],
-                  "totalWindows": 3,
-                  "coveredWindows": 3,
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []
