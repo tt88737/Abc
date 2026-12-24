@@ -1,5 +1,5 @@
 window.__FIXED8_PATTERN_REPORT__ = {
-  "generatedAt": "2026-12-23T19:57:33.246Z",
+  "generatedAt": "2026-12-24T14:30:35.996Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -26383,7 +26383,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
       "currentWindow": {
         "start": 356,
         "end": 360,
-        "count": 2,
+        "count": 3,
         "expected": 5,
         "basisStart": 231,
         "basisEnd": 355,
@@ -26461,7 +26461,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 3,
+        "remainingDraws": 2,
         "nextAction": "watch-current-window",
         "switchSignal": "active-window-not-covered-yet"
       }
@@ -26481,10 +26481,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "46",
         "49"
       ],
-      "totalWindows": 353,
-      "coveredWindows": 291,
+      "totalWindows": 354,
+      "coveredWindows": 292,
       "missCount": 62,
-      "hitRate": 82.44,
+      "hitRate": 82.49,
       "fullCovered": false,
       "missWindows": [
         {
@@ -35394,7 +35394,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
       "currentWindow": {
         "start": 136,
         "end": 140,
-        "count": 0,
+        "count": 1,
         "expected": 5,
         "basisStart": null,
         "basisEnd": null,
@@ -35474,9 +35474,9 @@ window.__FIXED8_PATTERN_REPORT__ = {
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 5,
+        "remainingDraws": 4,
         "nextAction": "watch-current-window",
-        "switchSignal": "no-current-draws"
+        "switchSignal": "active-window-not-covered-yet"
       }
     },
     {
@@ -35494,10 +35494,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "46",
         "49"
       ],
-      "totalWindows": 131,
-      "coveredWindows": 129,
+      "totalWindows": 132,
+      "coveredWindows": 130,
       "missCount": 2,
-      "hitRate": 98.47,
+      "hitRate": 98.48,
       "fullCovered": false,
       "missWindows": [
         {
