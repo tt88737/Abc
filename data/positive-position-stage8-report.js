@@ -1,8 +1,8 @@
 window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
-  "generatedAt": "2026-12-27T14:28:53.506Z",
+  "generatedAt": "2026-12-27T18:38:59.828Z",
   "sources": [
     {
-      "generatedAt": "2026-12-27T14:28:53.979Z",
+      "generatedAt": "2026-12-27T18:39:00.414Z",
       "source": "am",
       "sourceName": "澳门",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -2523,7 +2523,7 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
       ]
     },
     {
-      "generatedAt": "2026-12-27T14:28:53.985Z",
+      "generatedAt": "2026-12-27T18:39:00.423Z",
       "source": "hk",
       "sourceName": "香港",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -4526,6 +4526,360 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
                   ],
                   "totalWindows": 3,
                   "coveredWindows": 3,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                }
+              ],
+              "fullCovered": true
+            },
+            {
+              "id": "231-365",
+              "start": 231,
+              "end": 365,
+              "positions": [
+                {
+                  "position": 1,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 2,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 3,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 4,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 5,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 6,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                }
+              ],
+              "fullCovered": true
+            }
+          ],
+          "fullCovered": true
+        },
+        {
+          "year": "2026",
+          "phases": [
+            {
+              "id": "001-115",
+              "start": 1,
+              "end": 115,
+              "positions": [
+                {
+                  "position": 1,
+                  "pool": [
+                    "03",
+                    "05",
+                    "06",
+                    "09",
+                    "12",
+                    "14",
+                    "16",
+                    "47"
+                  ],
+                  "totalWindows": 23,
+                  "coveredWindows": 23,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 2,
+                  "pool": [
+                    "04",
+                    "07",
+                    "10",
+                    "11",
+                    "12",
+                    "16",
+                    "23",
+                    "44"
+                  ],
+                  "totalWindows": 23,
+                  "coveredWindows": 23,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 3,
+                  "pool": [
+                    "07",
+                    "08",
+                    "22",
+                    "23",
+                    "24",
+                    "26",
+                    "29",
+                    "45"
+                  ],
+                  "totalWindows": 23,
+                  "coveredWindows": 23,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 4,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "05",
+                    "09",
+                    "10",
+                    "21",
+                    "34"
+                  ],
+                  "totalWindows": 23,
+                  "coveredWindows": 23,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 5,
+                  "pool": [
+                    "05",
+                    "13",
+                    "14",
+                    "16",
+                    "18",
+                    "28",
+                    "31",
+                    "49"
+                  ],
+                  "totalWindows": 23,
+                  "coveredWindows": 23,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 6,
+                  "pool": [
+                    "06",
+                    "08",
+                    "14",
+                    "31",
+                    "33",
+                    "37",
+                    "40",
+                    "45"
+                  ],
+                  "totalWindows": 23,
+                  "coveredWindows": 23,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                }
+              ],
+              "fullCovered": true
+            },
+            {
+              "id": "116-230",
+              "start": 116,
+              "end": 230,
+              "positions": [
+                {
+                  "position": 1,
+                  "pool": [
+                    "02",
+                    "04",
+                    "06",
+                    "08",
+                    "11",
+                    "15",
+                    "24",
+                    "47"
+                  ],
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 2,
+                  "pool": [
+                    "01",
+                    "04",
+                    "09",
+                    "11",
+                    "14",
+                    "18",
+                    "20",
+                    "32"
+                  ],
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 3,
+                  "pool": [
+                    "03",
+                    "07",
+                    "12",
+                    "17",
+                    "18",
+                    "20",
+                    "21",
+                    "28"
+                  ],
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 4,
+                  "pool": [
+                    "03",
+                    "04",
+                    "05",
+                    "10",
+                    "12",
+                    "17",
+                    "37",
+                    "42"
+                  ],
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 5,
+                  "pool": [
+                    "02",
+                    "05",
+                    "09",
+                    "11",
+                    "13",
+                    "19",
+                    "23",
+                    "29"
+                  ],
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
+                  "hitRate": 100,
+                  "fullCovered": true,
+                  "missWindows": []
+                },
+                {
+                  "position": 6,
+                  "pool": [
+                    "02",
+                    "10",
+                    "11",
+                    "15",
+                    "17",
+                    "18",
+                    "23",
+                    "35"
+                  ],
+                  "totalWindows": 4,
+                  "coveredWindows": 4,
                   "hitRate": 100,
                   "fullCovered": true,
                   "missWindows": []

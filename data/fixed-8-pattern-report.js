@@ -1,5 +1,5 @@
 window.__FIXED8_PATTERN_REPORT__ = {
-  "generatedAt": "2026-12-27T14:28:53.392Z",
+  "generatedAt": "2026-12-27T18:38:59.704Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -34233,6 +34233,1369 @@ window.__FIXED8_PATTERN_REPORT__ = {
             "36",
             "38",
             "41"
+          ]
+        }
+      ],
+      "phasePlan": null,
+      "presetThreePhasePlan": null,
+      "walkForwardPlan": null,
+      "crossYearWalkForwardPlan": null,
+      "currentWindow": null
+    },
+    {
+      "source": "hk",
+      "year": "2026",
+      "mode": "fixed-block",
+      "poolSize": 8,
+      "pool": [
+        "08",
+        "11",
+        "13",
+        "19",
+        "20",
+        "34",
+        "43",
+        "46"
+      ],
+      "totalWindows": 27,
+      "coveredWindows": 27,
+      "missCount": 0,
+      "hitRate": 100,
+      "fullCovered": true,
+      "missWindows": [],
+      "phasePlan": {
+        "phaseCount": 1,
+        "fullCovered": true,
+        "phases": [
+          {
+            "start": 1,
+            "end": 135,
+            "windowCount": 27,
+            "pool": [
+              "02",
+              "03",
+              "07",
+              "08",
+              "11",
+              "13",
+              "20",
+              "27"
+            ],
+            "coveredWindows": 27
+          }
+        ]
+      },
+      "presetThreePhasePlan": {
+        "phaseCount": 3,
+        "fullCovered": true,
+        "phases": [
+          {
+            "start": 1,
+            "end": 115,
+            "windowCount": 23,
+            "pool": [
+              "08",
+              "19",
+              "20",
+              "27",
+              "28",
+              "34",
+              "46",
+              "49"
+            ],
+            "coveredWindows": 23,
+            "missCount": 0,
+            "fullCovered": true,
+            "missWindows": []
+          },
+          {
+            "start": 116,
+            "end": 230,
+            "windowCount": 4,
+            "pool": [
+              "11",
+              "15",
+              "17",
+              "29",
+              "43",
+              "44",
+              "46",
+              "48"
+            ],
+            "coveredWindows": 4,
+            "missCount": 0,
+            "fullCovered": true,
+            "missWindows": []
+          },
+          {
+            "start": 231,
+            "end": 365,
+            "windowCount": 0,
+            "pool": [],
+            "coveredWindows": 0,
+            "missCount": 0,
+            "fullCovered": true,
+            "missWindows": []
+          }
+        ]
+      },
+      "walkForwardPlan": {
+        "totalWindows": 25,
+        "coveredWindows": 10,
+        "missCount": 15,
+        "hitRate": 40,
+        "evaluations": [
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 6,
+            "end": 10,
+            "basisStart": 1,
+            "basisEnd": 5,
+            "basisWindowCount": 1,
+            "pool": [
+              "01"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 11,
+            "end": 15,
+            "basisStart": 1,
+            "basisEnd": 10,
+            "basisWindowCount": 2,
+            "pool": [
+              "27"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 16,
+            "end": 20,
+            "basisStart": 1,
+            "basisEnd": 15,
+            "basisWindowCount": 3,
+            "pool": [
+              "05",
+              "27"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 21,
+            "end": 25,
+            "basisStart": 1,
+            "basisEnd": 20,
+            "basisWindowCount": 4,
+            "pool": [
+              "04",
+              "05",
+              "27"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 26,
+            "end": 30,
+            "basisStart": 1,
+            "basisEnd": 25,
+            "basisWindowCount": 5,
+            "pool": [
+              "04",
+              "11",
+              "27"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 31,
+            "end": 35,
+            "basisStart": 1,
+            "basisEnd": 30,
+            "basisWindowCount": 6,
+            "pool": [
+              "04",
+              "11",
+              "13",
+              "27"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 36,
+            "end": 40,
+            "basisStart": 1,
+            "basisEnd": 35,
+            "basisWindowCount": 7,
+            "pool": [
+              "03",
+              "04",
+              "11",
+              "13",
+              "27"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 41,
+            "end": 45,
+            "basisStart": 1,
+            "basisEnd": 40,
+            "basisWindowCount": 8,
+            "pool": [
+              "03",
+              "11",
+              "13",
+              "27",
+              "40"
+            ],
+            "hits": [
+              "40"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 46,
+            "end": 50,
+            "basisStart": 1,
+            "basisEnd": 45,
+            "basisWindowCount": 9,
+            "pool": [
+              "03",
+              "05",
+              "27",
+              "34",
+              "40"
+            ],
+            "hits": [
+              "40"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 51,
+            "end": 55,
+            "basisStart": 1,
+            "basisEnd": 50,
+            "basisWindowCount": 10,
+            "pool": [
+              "03",
+              "11",
+              "13",
+              "27",
+              "40"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 56,
+            "end": 60,
+            "basisStart": 1,
+            "basisEnd": 55,
+            "basisWindowCount": 11,
+            "pool": [
+              "11",
+              "13",
+              "19",
+              "27",
+              "40"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 61,
+            "end": 65,
+            "basisStart": 1,
+            "basisEnd": 60,
+            "basisWindowCount": 12,
+            "pool": [
+              "19",
+              "27",
+              "34",
+              "40",
+              "42"
+            ],
+            "hits": [
+              "27"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 66,
+            "end": 70,
+            "basisStart": 1,
+            "basisEnd": 65,
+            "basisWindowCount": 13,
+            "pool": [
+              "11",
+              "13",
+              "19",
+              "20",
+              "27",
+              "40"
+            ],
+            "hits": [
+              "13"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 71,
+            "end": 75,
+            "basisStart": 1,
+            "basisEnd": 70,
+            "basisWindowCount": 14,
+            "pool": [
+              "11",
+              "13",
+              "19",
+              "20",
+              "40",
+              "46"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 76,
+            "end": 80,
+            "basisStart": 1,
+            "basisEnd": 75,
+            "basisWindowCount": 15,
+            "pool": [
+              "11",
+              "13",
+              "19",
+              "20",
+              "27",
+              "40"
+            ],
+            "hits": [
+              "11",
+              "27"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 81,
+            "end": 85,
+            "basisStart": 1,
+            "basisEnd": 80,
+            "basisWindowCount": 16,
+            "pool": [
+              "11",
+              "13",
+              "19",
+              "20",
+              "27",
+              "40"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 86,
+            "end": 90,
+            "basisStart": 1,
+            "basisEnd": 85,
+            "basisWindowCount": 17,
+            "pool": [
+              "10",
+              "19",
+              "27",
+              "34",
+              "40",
+              "42"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 91,
+            "end": 95,
+            "basisStart": 1,
+            "basisEnd": 90,
+            "basisWindowCount": 18,
+            "pool": [
+              "13",
+              "19",
+              "27",
+              "34",
+              "40",
+              "42"
+            ],
+            "hits": [
+              "34",
+              "42"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 96,
+            "end": 100,
+            "basisStart": 1,
+            "basisEnd": 95,
+            "basisWindowCount": 19,
+            "pool": [
+              "13",
+              "19",
+              "27",
+              "34",
+              "40",
+              "42"
+            ],
+            "hits": [
+              "19",
+              "34"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 101,
+            "end": 105,
+            "basisStart": 1,
+            "basisEnd": 100,
+            "basisWindowCount": 20,
+            "pool": [
+              "13",
+              "19",
+              "27",
+              "34",
+              "40",
+              "42"
+            ],
+            "hits": [
+              "19"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 106,
+            "end": 110,
+            "basisStart": 1,
+            "basisEnd": 105,
+            "basisWindowCount": 21,
+            "pool": [
+              "03",
+              "08",
+              "10",
+              "27",
+              "34",
+              "42",
+              "49"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 111,
+            "end": 115,
+            "basisStart": 1,
+            "basisEnd": 110,
+            "basisWindowCount": 22,
+            "pool": [
+              "02",
+              "03",
+              "05",
+              "08",
+              "13",
+              "20",
+              "27",
+              "34"
+            ],
+            "hits": [
+              "05",
+              "20"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 121,
+            "end": 125,
+            "basisStart": 116,
+            "basisEnd": 120,
+            "basisWindowCount": 1,
+            "pool": [
+              "08"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 126,
+            "end": 130,
+            "basisStart": 116,
+            "basisEnd": 125,
+            "basisWindowCount": 2,
+            "pool": [
+              "13"
+            ],
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 131,
+            "end": 135,
+            "basisStart": 116,
+            "basisEnd": 130,
+            "basisWindowCount": 3,
+            "pool": [
+              "11",
+              "13"
+            ],
+            "hits": [
+              "11",
+              "13"
+            ],
+            "covered": true
+          }
+        ]
+      },
+      "crossYearWalkForwardPlan": {
+        "totalWindows": 25,
+        "coveredWindows": 15,
+        "missCount": 10,
+        "hitRate": 60,
+        "evaluations": [
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 6,
+            "end": 10,
+            "pool": [
+              "01",
+              "02",
+              "03",
+              "08",
+              "13",
+              "14",
+              "20",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 1,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 5
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 11,
+            "end": 15,
+            "pool": [
+              "01",
+              "02",
+              "03",
+              "08",
+              "13",
+              "14",
+              "27",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 2,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 10
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 16,
+            "end": 20,
+            "pool": [
+              "01",
+              "02",
+              "03",
+              "08",
+              "13",
+              "14",
+              "27",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 3,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 15
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 21,
+            "end": 25,
+            "pool": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "08",
+              "13",
+              "20",
+              "27"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 4,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 20
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 26,
+            "end": 30,
+            "pool": [
+              "01",
+              "02",
+              "04",
+              "08",
+              "11",
+              "13",
+              "20",
+              "27"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 5,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 25
+            },
+            "hits": [
+              "13"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 31,
+            "end": 35,
+            "pool": [
+              "01",
+              "02",
+              "04",
+              "08",
+              "11",
+              "13",
+              "20",
+              "27"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 6,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 30
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 36,
+            "end": 40,
+            "pool": [
+              "02",
+              "03",
+              "04",
+              "08",
+              "11",
+              "13",
+              "27",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 7,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 35
+            },
+            "hits": [
+              "02"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 41,
+            "end": 45,
+            "pool": [
+              "02",
+              "03",
+              "08",
+              "11",
+              "13",
+              "27",
+              "40",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 8,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 40
+            },
+            "hits": [
+              "08",
+              "40"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 46,
+            "end": 50,
+            "pool": [
+              "02",
+              "03",
+              "08",
+              "13",
+              "27",
+              "34",
+              "40",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 9,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 45
+            },
+            "hits": [
+              "08",
+              "40"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 51,
+            "end": 55,
+            "pool": [
+              "02",
+              "03",
+              "08",
+              "11",
+              "13",
+              "27",
+              "40",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 10,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 50
+            },
+            "hits": [
+              "08"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 56,
+            "end": 60,
+            "pool": [
+              "02",
+              "03",
+              "08",
+              "11",
+              "13",
+              "27",
+              "40",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 11,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 55
+            },
+            "hits": [
+              "44"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 61,
+            "end": 65,
+            "pool": [
+              "02",
+              "08",
+              "13",
+              "27",
+              "34",
+              "40",
+              "42",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 12,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 60
+            },
+            "hits": [
+              "27"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 66,
+            "end": 70,
+            "pool": [
+              "02",
+              "08",
+              "11",
+              "13",
+              "20",
+              "27",
+              "40",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 13,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 65
+            },
+            "hits": [
+              "13"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 71,
+            "end": 75,
+            "pool": [
+              "02",
+              "08",
+              "11",
+              "13",
+              "20",
+              "40",
+              "44",
+              "46"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 14,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 70
+            },
+            "hits": [
+              "44"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 76,
+            "end": 80,
+            "pool": [
+              "02",
+              "08",
+              "11",
+              "13",
+              "20",
+              "27",
+              "40",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 15,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 75
+            },
+            "hits": [
+              "08",
+              "11",
+              "27"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 81,
+            "end": 85,
+            "pool": [
+              "02",
+              "08",
+              "11",
+              "13",
+              "20",
+              "27",
+              "40",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 16,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 80
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 86,
+            "end": 90,
+            "pool": [
+              "02",
+              "08",
+              "10",
+              "27",
+              "34",
+              "40",
+              "42",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 17,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 85
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 91,
+            "end": 95,
+            "pool": [
+              "02",
+              "08",
+              "13",
+              "27",
+              "34",
+              "40",
+              "42",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 18,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 90
+            },
+            "hits": [
+              "34",
+              "42"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 96,
+            "end": 100,
+            "pool": [
+              "02",
+              "08",
+              "13",
+              "27",
+              "34",
+              "40",
+              "42",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 19,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 95
+            },
+            "hits": [
+              "34"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 101,
+            "end": 105,
+            "pool": [
+              "02",
+              "08",
+              "13",
+              "27",
+              "34",
+              "40",
+              "42",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 20,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 100
+            },
+            "hits": [
+              "08"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 106,
+            "end": 110,
+            "pool": [
+              "02",
+              "03",
+              "08",
+              "10",
+              "13",
+              "27",
+              "34",
+              "42"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 21,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 105
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 1,
+            "phaseEnd": 115,
+            "start": 111,
+            "end": 115,
+            "pool": [
+              "02",
+              "03",
+              "08",
+              "13",
+              "20",
+              "27",
+              "34",
+              "44"
+            ],
+            "basis": {
+              "historyYearCount": 6,
+              "currentWindowCount": 22,
+              "currentBasisStart": 1,
+              "currentBasisEnd": 110
+            },
+            "hits": [
+              "20"
+            ],
+            "covered": true
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 121,
+            "end": 125,
+            "pool": [
+              "01",
+              "02",
+              "04",
+              "05",
+              "08",
+              "20",
+              "23",
+              "24"
+            ],
+            "basis": {
+              "historyYearCount": 4,
+              "currentWindowCount": 1,
+              "currentBasisStart": 116,
+              "currentBasisEnd": 120
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 126,
+            "end": 130,
+            "pool": [
+              "01",
+              "04",
+              "05",
+              "08",
+              "13",
+              "20",
+              "23",
+              "24"
+            ],
+            "basis": {
+              "historyYearCount": 4,
+              "currentWindowCount": 2,
+              "currentBasisStart": 116,
+              "currentBasisEnd": 125
+            },
+            "hits": [],
+            "covered": false
+          },
+          {
+            "phaseStart": 116,
+            "phaseEnd": 230,
+            "start": 131,
+            "end": 135,
+            "pool": [
+              "01",
+              "04",
+              "05",
+              "08",
+              "11",
+              "13",
+              "23",
+              "24"
+            ],
+            "basis": {
+              "historyYearCount": 4,
+              "currentWindowCount": 3,
+              "currentBasisStart": 116,
+              "currentBasisEnd": 130
+            },
+            "hits": [
+              "11",
+              "13"
+            ],
+            "covered": true
+          }
+        ]
+      },
+      "currentWindow": {
+        "start": 136,
+        "end": 140,
+        "count": 2,
+        "expected": 5,
+        "basisStart": null,
+        "basisEnd": null,
+        "basisWindowCount": 0,
+        "pool": [
+          "02",
+          "03",
+          "07",
+          "08",
+          "11",
+          "13",
+          "20",
+          "27"
+        ],
+        "crossYearPool": {
+          "phase": {
+            "start": 116,
+            "end": 230
+          },
+          "pool": [
+            "08",
+            "11",
+            "15",
+            "28",
+            "29",
+            "43",
+            "46",
+            "48"
+          ],
+          "basis": {
+            "historyYearCount": 4,
+            "currentWindowCount": 4,
+            "currentBasisStart": 116,
+            "currentBasisEnd": 135
+          }
+        },
+        "recommendedPool": [
+          "02",
+          "03",
+          "07",
+          "08",
+          "11",
+          "13",
+          "20",
+          "27"
+        ],
+        "recommendationMode": "same-year-stage",
+        "comparePools": {
+          "sameYearOnly": [
+            "02",
+            "03",
+            "07",
+            "13",
+            "20",
+            "27"
+          ],
+          "crossYearOnly": [
+            "15",
+            "28",
+            "29",
+            "43",
+            "46",
+            "48"
+          ],
+          "intersection": [
+            "08",
+            "11"
+          ]
+        },
+        "tracking": {
+          "status": "continue-current-stage",
+          "rule": "fixed-8-same-year-stage",
+          "noChangeBeforeWindowEnd": true,
+          "recalcWhen": "completed-window-miss",
+          "stageDecayWhen": "two-completed-window-misses",
+          "completedMissStreak": 0
+        },
+        "hits": [
+          {
+            "issue": 137,
+            "num": "11"
+          }
+        ],
+        "covered": true,
+        "remainingDraws": 3,
+        "nextAction": "continue-current-stage",
+        "switchSignal": "current-window-covered"
+      }
+    },
+    {
+      "source": "hk",
+      "year": "2026",
+      "mode": "rolling-contiguous",
+      "poolSize": 8,
+      "pool": [
+        "03",
+        "08",
+        "13",
+        "20",
+        "28",
+        "34",
+        "46",
+        "49"
+      ],
+      "totalWindows": 133,
+      "coveredWindows": 130,
+      "missCount": 3,
+      "hitRate": 97.74,
+      "fullCovered": false,
+      "missWindows": [
+        {
+          "start": 8,
+          "end": 12,
+          "nums": [
+            "11",
+            "15",
+            "27",
+            "45"
+          ]
+        },
+        {
+          "start": 17,
+          "end": 21,
+          "nums": [
+            "04",
+            "10",
+            "12",
+            "33",
+            "40"
+          ]
+        },
+        {
+          "start": 133,
+          "end": 137,
+          "nums": [
+            "11",
+            "15",
+            "17",
+            "39",
+            "43"
           ]
         }
       ],
