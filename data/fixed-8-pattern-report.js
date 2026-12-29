@@ -1,5 +1,5 @@
 window.__FIXED8_PATTERN_REPORT__ = {
-  "generatedAt": "2026-12-28T23:49:48.060Z",
+  "generatedAt": "2026-12-29T14:30:27.682Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -26433,7 +26433,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
       "currentWindow": {
         "start": 361,
         "end": 365,
-        "count": 2,
+        "count": 3,
         "expected": 5,
         "basisStart": 231,
         "basisEnd": 360,
@@ -26511,7 +26511,7 @@ window.__FIXED8_PATTERN_REPORT__ = {
         },
         "hits": [],
         "covered": false,
-        "remainingDraws": 3,
+        "remainingDraws": 2,
         "nextAction": "watch-current-window",
         "switchSignal": "active-window-not-covered-yet"
       }
@@ -26531,10 +26531,10 @@ window.__FIXED8_PATTERN_REPORT__ = {
         "46",
         "49"
       ],
-      "totalWindows": 358,
-      "coveredWindows": 295,
+      "totalWindows": 359,
+      "coveredWindows": 296,
       "missCount": 63,
-      "hitRate": 82.4,
+      "hitRate": 82.45,
       "fullCovered": false,
       "missWindows": [
         {
