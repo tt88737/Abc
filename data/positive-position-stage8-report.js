@@ -1,8 +1,8 @@
 window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
-  "generatedAt": "2026-12-31T20:55:26.171Z",
+  "generatedAt": "2027-01-01T14:30:53.528Z",
   "sources": [
     {
-      "generatedAt": "2026-12-31T20:55:26.519Z",
+      "generatedAt": "2027-01-01T14:30:54.145Z",
       "source": "am",
       "sourceName": "澳门",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",
@@ -2519,11 +2519,365 @@ window.__POSITIVE_POSITION_STAGE8_REPORT__ = {
             }
           ],
           "fullCovered": true
+        },
+        {
+          "year": "2027",
+          "phases": [
+            {
+              "id": "001-115",
+              "start": 1,
+              "end": 115,
+              "positions": [
+                {
+                  "position": 1,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 2,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 3,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 4,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 5,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 6,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                }
+              ],
+              "fullCovered": true
+            },
+            {
+              "id": "116-230",
+              "start": 116,
+              "end": 230,
+              "positions": [
+                {
+                  "position": 1,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 2,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 3,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 4,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 5,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 6,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                }
+              ],
+              "fullCovered": true
+            },
+            {
+              "id": "231-365",
+              "start": 231,
+              "end": 365,
+              "positions": [
+                {
+                  "position": 1,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 2,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 3,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 4,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 5,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                },
+                {
+                  "position": 6,
+                  "pool": [
+                    "01",
+                    "02",
+                    "03",
+                    "04",
+                    "05",
+                    "06",
+                    "07",
+                    "08"
+                  ],
+                  "totalWindows": 0,
+                  "coveredWindows": 0,
+                  "hitRate": 0,
+                  "fullCovered": false,
+                  "missWindows": []
+                }
+              ],
+              "fullCovered": true
+            }
+          ],
+          "fullCovered": true
         }
       ]
     },
     {
-      "generatedAt": "2026-12-31T20:55:26.525Z",
+      "generatedAt": "2027-01-01T14:30:54.155Z",
       "source": "hk",
       "sourceName": "香港",
       "rule": "Position fixed 8: P1-P6 each uses its own stage pool; a 5-issue window is covered when that position opens at least one number from its pool.",

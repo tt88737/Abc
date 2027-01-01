@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:55:26.089Z",
+  "generatedAt": "2027-01-01T14:30:53.398Z",
   "poolRule": "fixed-8-codes",
   "modes": [
     "fixed-block",
@@ -27263,6 +27263,153 @@
           ]
         }
       ],
+      "phasePlan": null,
+      "presetThreePhasePlan": null,
+      "walkForwardPlan": null,
+      "crossYearWalkForwardPlan": null,
+      "currentWindow": null
+    },
+    {
+      "source": "am",
+      "year": "2027",
+      "mode": "fixed-block",
+      "poolSize": 8,
+      "pool": [],
+      "totalWindows": 0,
+      "coveredWindows": 0,
+      "missCount": 0,
+      "hitRate": 0,
+      "fullCovered": false,
+      "missWindows": [],
+      "phasePlan": {
+        "phaseCount": 0,
+        "fullCovered": true,
+        "phases": []
+      },
+      "presetThreePhasePlan": {
+        "phaseCount": 3,
+        "fullCovered": true,
+        "phases": [
+          {
+            "start": 1,
+            "end": 115,
+            "windowCount": 0,
+            "pool": [],
+            "coveredWindows": 0,
+            "missCount": 0,
+            "fullCovered": true,
+            "missWindows": []
+          },
+          {
+            "start": 116,
+            "end": 230,
+            "windowCount": 0,
+            "pool": [],
+            "coveredWindows": 0,
+            "missCount": 0,
+            "fullCovered": true,
+            "missWindows": []
+          },
+          {
+            "start": 231,
+            "end": 365,
+            "windowCount": 0,
+            "pool": [],
+            "coveredWindows": 0,
+            "missCount": 0,
+            "fullCovered": true,
+            "missWindows": []
+          }
+        ]
+      },
+      "walkForwardPlan": {
+        "totalWindows": 0,
+        "coveredWindows": 0,
+        "missCount": 0,
+        "hitRate": 0,
+        "evaluations": []
+      },
+      "crossYearWalkForwardPlan": {
+        "totalWindows": 0,
+        "coveredWindows": 0,
+        "missCount": 0,
+        "hitRate": 0,
+        "evaluations": []
+      },
+      "currentWindow": {
+        "start": 1,
+        "end": 5,
+        "count": 1,
+        "expected": 5,
+        "basisStart": null,
+        "basisEnd": null,
+        "basisWindowCount": 0,
+        "pool": [],
+        "crossYearPool": {
+          "phase": {
+            "start": 1,
+            "end": 115
+          },
+          "pool": [
+            "03",
+            "06",
+            "08",
+            "09",
+            "11",
+            "16",
+            "39",
+            "49"
+          ],
+          "basis": {
+            "historyYearCount": 6,
+            "currentWindowCount": 0,
+            "currentBasisStart": null,
+            "currentBasisEnd": null
+          }
+        },
+        "recommendedPool": [],
+        "recommendationMode": "same-year-stage",
+        "comparePools": {
+          "sameYearOnly": [],
+          "crossYearOnly": [
+            "03",
+            "06",
+            "08",
+            "09",
+            "11",
+            "16",
+            "39",
+            "49"
+          ],
+          "intersection": []
+        },
+        "tracking": {
+          "status": "watch-current-window",
+          "rule": "fixed-8-same-year-stage",
+          "noChangeBeforeWindowEnd": true,
+          "recalcWhen": "completed-window-miss",
+          "stageDecayWhen": "two-completed-window-misses",
+          "completedMissStreak": 0
+        },
+        "hits": [],
+        "covered": false,
+        "remainingDraws": 4,
+        "nextAction": "watch-current-window",
+        "switchSignal": "active-window-not-covered-yet"
+      }
+    },
+    {
+      "source": "am",
+      "year": "2027",
+      "mode": "rolling-contiguous",
+      "poolSize": 8,
+      "pool": [],
+      "totalWindows": 0,
+      "coveredWindows": 0,
+      "missCount": 0,
+      "hitRate": 0,
+      "fullCovered": false,
+      "missWindows": [],
       "phasePlan": null,
       "presetThreePhasePlan": null,
       "walkForwardPlan": null,
